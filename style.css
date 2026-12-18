@@ -1,0 +1,108 @@
+
+/* Background animation */
+body {
+    background: linear-gradient(120deg, #082047, #571372, #fbc2eb);
+    background-size: 300% 300%;
+    animation: backgroundMove 8s ease infinite;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Background movement */
+@keyframes backgroundMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Heading animation */
+h1 {
+    color: #e63946;
+    font-size: 50px;
+    animation: headingMove 2s ease-in-out infinite alternate;
+}
+
+@keyframes headingMove {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-10px);
+    }
+}
+
+/* Input box */
+input {
+    padding: 12px;
+    font-size: 18px;
+    border: 2px solid #555;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 12px #007bff;
+    outline: none;
+}
+
+/* Button animation */
+button {
+    padding: 12px 20px;
+    font-size: 18px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+    transform: scale(1.1);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Result animation */
+#result {
+    font-size: 24px;
+    font-weight: bold;
+    animation: resultFade 1s ease;
+}
+
+@keyframes resultFade {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Score animation */
+#score {
+    font-size: 22px;
+    color: #d8aaaa;
+    animation: scorePulse 2s infinite;
+}
+
+@keyframes scorePulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
